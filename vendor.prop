@@ -45,3 +45,4 @@ persist.vendor.fingerprint.type=side
 
 # SurfaceFlinger
 ro.surface_flinger.set_display_power_timer_ms=1000
+ro.surface_flinger.game_default_frame_rate_override=120
