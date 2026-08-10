@@ -14,6 +14,9 @@ $(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 # Inherit from alioth device
 $(call inherit-product, device/xiaomi/alioth/device.mk)
 
+# Gapps
+TARGET_BUILD_GAPPS := true
+
 PRODUCT_NAME := yaap_alioth
 PRODUCT_DEVICE := alioth
 PRODUCT_MANUFACTURER := Xiaomi
