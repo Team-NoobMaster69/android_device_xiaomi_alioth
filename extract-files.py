@@ -5,6 +5,7 @@
 #
 
 from camera_sat_fixup import fixup_sat_buffers
+from camera_session_fixup import fixup_camera_session_streams
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -30,6 +31,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     'vendor/lib64/camera/components/com.mi.node.watermark.so': blob_fixup()
         .add_needed('libpiex_shim.so'),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .call(fixup_camera_session_streams, need_tmp_dir=False),
     'vendor/lib64/hw/com.qti.chi.override.so': blob_fixup()
         .call(fixup_sat_buffers, need_tmp_dir=False),
     (
