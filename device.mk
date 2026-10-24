@@ -34,6 +34,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-miuicamera.xml
 
 PRODUCT_PACKAGES += \
+    alioth_camera_st_license \
     gralloc.qcom \
     libcamera_jpegutil_jni.xiaomi \
     libgui_camera_shim \
