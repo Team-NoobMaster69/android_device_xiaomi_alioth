@@ -1,0 +1,31 @@
+cc_library_shared {
+    name: "libgui_camera_shim",
+    compile_multilib: "64",
+    srcs: [
+        "camera_surface.cpp",
+        "libgui_camera_shim.c",
+    ],
+    header_libs: ["jni_headers"],
+    shared_libs: [
+        "libandroid_runtime",
+        "libgui",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_library_shared {
+    name: "libcamera_jpegutil_jni.xiaomi",
+    compile_multilib: "64",
+    srcs: ["camera_jpeg.cpp"],
+    header_libs: ["jni_headers"],
+    shared_libs: [
+        "libandroid",
+        "libnativewindow",
+    ],
+}
+
+cc_test_host {
+    name: "miui_camera_jpeg_blob_test",
+    srcs: ["jpeg_blob_test.cpp"],
+}

@@ -1,0 +1,4 @@
+# Legacy MIUI camera status must not grant unrelated system-property writes.
+system_internal_prop(miui_camera_apk_prop)
+set_prop(cameraserver, miui_camera_apk_prop)
+get_prop(platform_app_36, miui_camera_apk_prop)
